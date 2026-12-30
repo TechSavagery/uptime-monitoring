@@ -13,7 +13,7 @@
     "time": 476,
     "timeDay": 366,
     "timeWeek": 386,
-    "timeMonth": 407,
+    "timeMonth": 409,
     "timeYear": 463,
     "dailyMinutesDown": {
       "2026-01-30": 576,
@@ -52,7 +52,7 @@
     "time": 350,
     "timeDay": 382,
     "timeWeek": 428,
-    "timeMonth": 385,
+    "timeMonth": 388,
     "timeYear": 362,
     "dailyMinutesDown": {
       "2026-05-10": 149,
@@ -122,11 +122,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "93.15%",
     "uptimeMonth": "96.61%",
-    "uptimeYear": "10.17%",
+    "uptimeYear": "10.18%",
     "time": 184,
     "timeDay": 258,
     "timeWeek": 265,
-    "timeMonth": 163,
+    "timeMonth": 165,
     "timeYear": 184,
     "dailyMinutesDown": {
       "2026-11-21": 1408,
@@ -479,7 +479,7 @@
     "timeMonth": 0,
     "timeYear": 677,
     "dailyMinutesDown": {
-      "2026-12-30": 198,
+      "2026-12-30": 245,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -853,11 +853,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "92.79%",
+    "uptimeYear": "92.80%",
     "time": 432,
     "timeDay": 296,
     "timeWeek": 331,
-    "timeMonth": 395,
+    "timeMonth": 393,
     "timeYear": 415,
     "dailyMinutesDown": {
       "2026-01-08": 596,
@@ -905,7 +905,7 @@
     "time": 404,
     "timeDay": 316,
     "timeWeek": 333,
-    "timeMonth": 396,
+    "timeMonth": 397,
     "timeYear": 368,
     "dailyMinutesDown": {
       "2026-01-30": 576,
@@ -945,7 +945,7 @@
     "time": 1325,
     "timeDay": 1023,
     "timeWeek": 1561,
-    "timeMonth": 1982,
+    "timeMonth": 2038,
     "timeYear": 1335,
     "dailyMinutesDown": {
       "2026-06-14": 442,
@@ -1021,7 +1021,7 @@
     "time": 559,
     "timeDay": 299,
     "timeWeek": 309,
-    "timeMonth": 340,
+    "timeMonth": 338,
     "timeYear": 546,
     "dailyMinutesDown": {
       "2026-03-25": 110,
@@ -1035,14 +1035,14 @@
     "slug": "cameron-moresco-cp-as",
     "status": "down",
     "uptime": "99.33%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "80.96%",
-    "uptimeMonth": "87.02%",
-    "uptimeYear": "97.04%",
+    "uptimeDay": "96.68%",
+    "uptimeWeek": "80.50%",
+    "uptimeMonth": "86.91%",
+    "uptimeYear": "97.03%",
     "time": 296,
     "timeDay": 125,
     "timeWeek": 208,
-    "timeMonth": 221,
+    "timeMonth": 224,
     "timeYear": 270,
     "dailyMinutesDown": {
       "2026-07-24": 129,
@@ -1111,7 +1111,7 @@
       "2026-12-26": 266,
       "2026-12-27": 386,
       "2026-12-28": 612,
-      "2026-12-30": 1
+      "2026-12-30": 48
     }
   },
   {
@@ -1128,7 +1128,7 @@
     "time": 316,
     "timeDay": 314,
     "timeWeek": 181,
-    "timeMonth": 260,
+    "timeMonth": 257,
     "timeYear": 315,
     "dailyMinutesDown": {
       "2026-01-30": 577,
@@ -1179,7 +1179,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 199,
+      "2026-12-30": 246,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -1560,7 +1560,7 @@
     "time": 395,
     "timeDay": 338,
     "timeWeek": 354,
-    "timeMonth": 316,
+    "timeMonth": 324,
     "timeYear": 389,
     "dailyMinutesDown": {
       "2026-01-30": 577,
@@ -1693,7 +1693,7 @@
     "time": 371,
     "timeDay": 254,
     "timeWeek": 236,
-    "timeMonth": 337,
+    "timeMonth": 340,
     "timeYear": 348,
     "dailyMinutesDown": {
       "2026-06-07": 304,
